@@ -22,8 +22,7 @@ The project explores how technology can be applied to support eldercare manageme
 - Shared Timeline
 - Role based access
 - Adding documents and pictures to each resident (implemented in the future)
-- 
-<!-- Add project screenshots below -->
+  
 
 ## 📂 Project Structure
 
@@ -52,7 +51,7 @@ Installation
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/CareSync.git
+   git clone https://github.com/Himasara-Dilan/CareSync.git
    ```
 
 2. Navigate to the project directory:
