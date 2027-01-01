@@ -151,6 +151,4 @@ IT Diploma Student | Aspiring Software Developer
 
 ---
 
-\<p align="center">
-&#x20; \<i>Care management through connected technology.\</i>
-\</p>
+
