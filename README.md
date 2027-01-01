@@ -1,57 +1,115 @@
-**CareSync**
-Eldercare Management System
+# CareSync
 
-A software development project created for an eldercare organisation, with the aim of supporting its operations through technology.
+### Eldercare Management Application
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)" /> \</p>
+
+\<p align="center">   An application designed to support resident management and daily care record tracking in an eldercare environment. \</p>
+
 ---
 
-**Project Overview**
+## 📌 Overview
 
-CareSync is an eldercare-focused software project developed in the context of a real-world organisation.
+CareSync is a Flutter-based eldercare management application developed for an eldercare organisation.
 
-The project explores how technology can be applied to support eldercare management and improve the organisation's existing processes.
+The project aims to support the organisation's care management processes by providing a centralised application for managing resident information, recording daily care activities and maintaining accessible care records.
 
-**Project Objectives**
+The application includes separate interfaces for administrators and nursing staff, allowing users to access features according to their assigned roles.
 
-- Develop a technology-based solution for an eldercare organisation.
-- Address relevant organisational needs through software development.
-- Apply programming and software development concepts to a practical project.
-- Create a system that can support more organised management processes.
+## ✨ Key Features
 
-**Features**
+### 1. Staff Authentication
 
-- Shared Timeline
-- Role based access
-- Adding documents and pictures to each resident (implemented in the future)
-  
+- Secure staff login using Supabase Authentication.
+- Role-based access for administrators and nurses.
+- Separate dashboards for each staff role.
+- Staff logout functionality.
 
-## 📂 Project Structure
+### 2. Resident Management
 
-```text
-CareSync/
-│
-├── src/
-├── assets/
-├── docs/
-├── screenshots/
-├── README.md
-└── .gitignore
-```
+- Register new residents.
+- View registered residents.
+- Access individual resident profiles.
+- Edit resident information.
+- Maintain admission details, emergency contacts and medical information.
 
-*Update this structure to match the actual project files.*
+### 3. Care Record Management
 
-Getting Started
+- Create and save individual resident care records.
+- Categorise care activities.
+- Record notes relating to daily care activities.
+- Associate records with the relevant resident and logged-in staff member.
 
-Prerequisites
+Supported care categories include:
 
-- [Required software or tools]
-- [Required dependencies]
+- Meals and Food Intake
+- Medication Administration
+- General Health Observation
+- Daily Activities and Mobility
+- Incidents or Concerns
+- Personal Hygiene and Bathing
 
-Installation
+### 4. Shared Care Timeline
+
+- View care records across residents.
+- Display resident names alongside their care records.
+- View care categories, notes and timestamps.
+- Refresh the timeline to retrieve updated records.
+
+### 5. Role-Based Dashboards
+
+- Dedicated administrator dashboard.
+- Dedicated nurse dashboard.
+- Quick access to resident management and care activities.
+
+## 🛠️ Technologies Used
+
+| Technology         | Purpose                             |
+| ------------------ | ----------------------------------- |
+| Flutter            | Application development and UI      |
+| Dart               | Primary programming language        |
+| Supabase           | Backend services and authentication |
+| Supabase Database  | Cloud data storage                  |
+| Visual Studio Code | Development environment             |
+
+## 🏗️ Application Structure
+
+The application is organised into separate Dart files to manage its different screens and functionality.
+
+| File                    | Responsibility                                      |
+| ----------------------- | --------------------------------------------------- |
+| `main.dart`             | Application entry point and Supabase initialisation |
+| `login_screen.dart`     | Staff authentication                                |
+| `admin_dashboard.dart`  | Administrator dashboard                             |
+| `nurse_home.dart`       | Nurse dashboard                                     |
+| `resident_list.dart`    | Resident listing and management                     |
+| `resident_profile.dart` | Individual resident profiles                        |
+| `resident_form.dart`    | Resident registration and editing                   |
+| `add_care_record.dart`  | Care record creation                                |
+| `timeline_screen.dart`  | Shared care timeline                                |
+| `database_helper.dart`  | Database operations                                 |
+
+## 🖥️ Screenshots
+
+Screenshots of the application will be added here to demonstrate its interface and functionality.
+
+\<!-- Add screenshots of the login screen, dashboards, resident profiles and care timeline here. -->
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Flutter SDK
+- Dart SDK
+- Visual Studio Code or Android Studio
+- A configured Supabase project
+
+### Installation
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Himasara-Dilan/CareSync.git
+   git clone https://github.com/YOUR-USERNAME/CareSync.git
    ```
 
 2. Navigate to the project directory:
@@ -60,13 +118,33 @@ Installation
    cd CareSync
    ```
 
-3. Install the required dependencies.
+3. Install dependencies:
 
-4. Follow the project-specific instructions to run the application.
+   ```bash
+   flutter pub get
+   ```
 
-## 📚 Project Background
+4. Configure the Supabase project credentials.
 
-CareSync was developed as a project for an eldercare organisation, providing an opportunity to apply technical knowledge and software development skills to a practical organisational context.
+5. Run the application:
+
+   ```bash
+   flutter run
+   ```
+
+*Note: The project configuration, dependency manifest and Supabase database setup must be included before these instructions can be used as a complete installation guide.*
+
+## 🎯 Project Purpose
+
+CareSync was developed in the context of an eldercare organisation to explore the application of software development in supporting everyday care management processes.
+
+The project provided practical experience in:
+
+- Mobile application development.
+- User interface design.
+- Authentication and role-based access.
+- Database integration and data management.
+- Building functionality around organisational requirements.
 
 ## 👨‍💻 Developer
 
@@ -74,8 +152,10 @@ CareSync was developed as a project for an eldercare organisation, providing an 
 
 IT Diploma Student | Aspiring Software Developer
 
-[GitHub](https://github.com/Himasara-Dilan)
+[GitHub Profile](https://github.com/himasara-dilan)
 
 ---
 
-*Developed as an eldercare-focused software project.*
+\<p align="center">
+&#x20; \<i>Care management through connected technology.\</i>
+\</p>
