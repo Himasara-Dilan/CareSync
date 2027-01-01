@@ -104,7 +104,7 @@ Screenshots of the application will be added here to demonstrate its interface a
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/CareSync.git
+   git clone https://github.com/Himasara-Dilan/CareSync.git
    ```
 
 2. Navigate to the project directory:
